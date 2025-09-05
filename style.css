@@ -1,0 +1,62 @@
+body {
+    background-color: rgb(31, 156, 179);
+    font: normal 18pt Arial;
+    text-align: center; /* centraliza textos e inputs */
+}
+
+.botoes {
+    display: flex;
+    flex-direction: column; /* um embaixo do outro */
+    align-items: center;    /* centraliza */
+    gap: 15px;              /* espaço entre os elementos */
+}
+
+input {
+    font: normal 18pt Arial;
+    width: 300px;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.botoes {
+    position: absolute; /* sobrepõe a imagem */
+    top: 50%;           /* centraliza verticalmente */
+    left: 50%;          /* centraliza horizontalmente */
+    transform: translate(-50%, -50%); /* centraliza perfeitamente */
+    background-color: rgba(255, 255, 255, 0.7); /* fundo semi-transparente */
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+button:hover {
+    background-color: #4caf50;
+}
+
+#res {
+    margin-top: 15px; /* adiciona espaço acima do resultado */
+    font-weight: bold; /* opcional para destacar */
+    font-size: 20px;
+    display: flex;   
+    flex-direction: column; 
+    gap: 15px;       
+}
+
+img {
+    max-width: 100%;       /* nunca ultrapassa a largura da tela */
+    max-height: 700px;     /* altura máxima da imagem */
+    width: auto;
+    height: auto;          /* mantém proporção */
+    display: block;
+    margin: 0 auto;
+    border-radius: 10px;
+}
+
+.imagem-container {
+    position: relative; /* necessário para os filhos com absolute */
+    display: inline-block; /* ajusta ao tamanho da imagem */
+}
